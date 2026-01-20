@@ -1,0 +1,30 @@
+[2025-07-13 00:06:24,788::geom_eval::INFO] JS bond distances of complete mols: 
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-6|4:	0.1615
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-6|1:	0.1955
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-8|1:	0.1465
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-7|1:	0.1100
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-8|2:	0.1702
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-6|2:	0.2418
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-7|4:	0.1012
+[2025-07-13 00:06:24,789::geom_eval::INFO] JSD_6-7|2:	0.1269
+[2025-07-13 00:06:33,304::geom_eval::INFO] JSD_CC_2A:	0.1163
+[2025-07-13 00:06:33,304::geom_eval::INFO] JSD_All_12A:	0.0331
+[2025-07-13 00:06:33,547::geom_eval::INFO] QED:   Mean: 0.538 Median: 0.546
+[2025-07-13 00:06:33,549::geom_eval::INFO] SA:    Mean: 0.666 Median: 0.660
+[2025-07-13 04:27:50,876::Posecheck_eval::INFO] clash: mean=6.4090, median=4.0000, std=8.2617
+[2025-07-13 04:27:50,880::Posecheck_eval::INFO] strain: Q1=72.8950, median=170.1700, Q3=523.6650, std=145306091492690336.0000
+[2025-07-13 04:27:50,881::Posecheck_eval::INFO] qed: mean=0.5346, median=0.5427, std=0.1909
+[2025-07-13 04:27:50,883::Posecheck_eval::INFO] sa: mean=0.6701, median=0.6600, std=0.1408
+[2025-07-13 04:27:50,885::Posecheck_eval::INFO] size: mean=22.6355, median=23.0000, std=9.3820
+[2025-07-13 17:04:38,786::Chem_eval::INFO] Score Only:
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Improvement (MPBG%) in Vina Mean: 7.954917171159174
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Delta Binding (IMP%): 56.50494493846972
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Mean Vina (Evina): -6.939092026107775
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Minimize:
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Improvement (MPBG%) in Vina Mean: 12.947874056128423
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Delta Binding (IMP%): 60.70144085162885
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Mean Vina (Evina): -7.301381882071046
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Dock:
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Improvement (MPBG%) in Vina Mean: 10.781093880035563
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Delta Binding (IMP%): 60.77835343970164
+[2025-07-13 17:04:38,787::Chem_eval::INFO] Mean Vina (Evina): -8.062341722778557
